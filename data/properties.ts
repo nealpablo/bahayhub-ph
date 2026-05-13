@@ -190,9 +190,9 @@ export const properties: Property[] = [
     lotArea: 2000,
     description: 'Prime commercial space in premier IT Park. Modern office building with conference rooms, cafeteria, and parking. Ideal for multinational companies and startups.',
     amenities: ['Parking', 'Conference Rooms', 'Cafeteria', 'Security', 'WiFi', 'Power Backup', 'Elevators'],
-    featuredImage: 'https://images.unsplash.com/photo-1497366216548-d352b150baa0?w=1200&h=800&fit=crop',
+    featuredImage: 'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
     galleryImages: [
-      'https://images.unsplash.com/photo-1497366216548-d352b150baa0?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
       'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1454876346933-27c9fe60eaa3?w=1200&h=800&fit=crop',
     ],
@@ -320,7 +320,7 @@ export const properties: Property[] = [
     lotArea: 120,
     description: 'Contemporary townhouse development with modern architecture and amenities. Gated community with 24/7 security, playgrounds, and commercial areas. Family-friendly environment.',
     amenities: ['Parking', 'Playground', 'Basketball Court', 'Retail Areas', 'Security', 'Landscaping'],
-    featuredImage: 'https://images.unsplash.com/photo-1598928506300-d67e0b8b0e1a?w=1200&h=800&fit=crop',
+    featuredImage: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop&q=80',
       'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop&q=80',
@@ -480,7 +480,7 @@ export const properties: Property[] = [
     galleryImages: [
       'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1488978313398-5bf4dafae11e?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1497366216548-d352b150baa0?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
     ],
     propertyType: 'Commercial',
     status: 'For Sale',
