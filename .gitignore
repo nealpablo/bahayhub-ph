@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+.vercel
+dist
+build
+.idea
+.vscode
+*.swp
+*.swo
+.eslintcache
