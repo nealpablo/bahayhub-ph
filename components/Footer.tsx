@@ -122,7 +122,6 @@ export default function Footer() {
         {/* Bottom */}
         <div className="border-t border-secondary pt-8 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
           <p>&copy; {currentYear} BahayHub PH. All rights reserved.</p>
-          <p>A hypothetical real estate portfolio project inspired by modern design principles.</p>
         </div>
       </div>
     </footer>
