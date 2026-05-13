@@ -245,8 +245,8 @@ export const properties: Property[] = [
     featuredImage: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop',
     galleryImages: [
       'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1545594861-20d191324fb1?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1565538810633-9deb67dab5ad?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&h=800&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
     ],
     propertyType: 'Condo',
     status: 'For Rent',
@@ -557,8 +557,8 @@ export const properties: Property[] = [
     featuredImage: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop',
     galleryImages: [
       'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1545594861-20d191324fb1?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1565538810633-9deb67dab5ad?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&h=800&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
     ],
     propertyType: 'Condo',
     status: 'For Sale',
@@ -610,7 +610,7 @@ export const properties: Property[] = [
     galleryImages: [
       'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1545595859-d2b8f30c1d1d?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1535694894f85b0c2e2fce76c07bb28a?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&h=800&fit=crop&q=80',
     ],
     propertyType: 'Condo',
     status: 'For Rent',

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { use, useState, useEffect } from 'react'
 import { properties } from '@/data/properties'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -23,18 +23,19 @@ import { motion } from 'framer-motion'
 import PropertyCard from '@/components/PropertyCard'
 
 interface PageProps {
-  params: {
+  params: Promise<{
     id: string
-  }
+  }>
 }
 
 export default function PropertyDetailsPage({ params }: PageProps) {
+  const { id } = use(params)
   const [isFavorite, setIsFavorite] = useState(false)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const [bedrooms, setBedrooms] = useState(1)
   const [loanYears, setLoanYears] = useState(20)
 
-  const property = properties.find((p) => p.id === params.id)
+  const property = properties.find((p) => p.id === id)
   const relatedProperties = properties
     .filter(
       (p) =>
@@ -45,8 +46,8 @@ export default function PropertyDetailsPage({ params }: PageProps) {
 
   useEffect(() => {
     const favorites = JSON.parse(localStorage.getItem('favorites') || '[]')
-    setIsFavorite(favorites.includes(params.id))
-  }, [params.id])
+    setIsFavorite(favorites.includes(id))
+  }, [id])
 
   if (!property) {
     return (
