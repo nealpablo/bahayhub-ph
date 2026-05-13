@@ -216,7 +216,7 @@ export const properties: Property[] = [
     lotArea: 800,
     description: 'Strategic residential lot in booming Clark area. Perfect for future home or investment. Near commercial establishments, hospitals, and schools. Easy highway access.',
     amenities: ['Highway Access', 'Utility Ready', 'Water Connection', 'Power Line', 'Security Gate'],
-    featuredImage: 'https://images.unsplash.com/photo-1500595046891-76fd92e17b37?w=1200&h=800&fit=crop',
+    featuredImage: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop&q=80',
     galleryImages: [
       'https://images.unsplash.com/photo-1500595046891-76fd92e17b37?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1500595046891-76fd92e17b37?w=1200&h=800&fit=crop',
@@ -322,8 +322,8 @@ export const properties: Property[] = [
     amenities: ['Parking', 'Playground', 'Basketball Court', 'Retail Areas', 'Security', 'Landscaping'],
     featuredImage: 'https://images.unsplash.com/photo-1598928506300-d67e0b8b0e1a?w=1200&h=800&fit=crop',
     galleryImages: [
-      'https://images.unsplash.com/photo-1598928506300-d67e0b8b0e1a?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1598928506300-d67e0b8b0e1a?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop&q=80',
       'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1200&h=800&fit=crop',
     ],
     propertyType: 'House',
@@ -428,7 +428,7 @@ export const properties: Property[] = [
     galleryImages: [
       'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=800&fit=crop',
       'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1497366216548-d352b150baa0?w=1200&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&h=800&fit=crop&q=80',
     ],
     propertyType: 'Commercial',
     status: 'For Sale',
